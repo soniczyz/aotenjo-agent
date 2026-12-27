@@ -1,0 +1,27 @@
+{
+  "name": "aotenjo-agent",
+  "version": "1.0.3",
+  "bridgeModVersion": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "Local Codex bridge for the official Aotenjo Lua mod loader",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "replay:v5": "node scripts/replay-v5.mjs",
+    "report:v5": "node scripts/report-v5.mjs",
+    "mcp": "node mcp/server.mjs",
+    "state": "node mcp/cli.mjs state",
+    "doctor": "node scripts/doctor.mjs",
+    "auto": "node mcp/auto.mjs",
+    "runs": "node mcp/runs.mjs",
+    "evaluate": "node mcp/evaluate.mjs",
+    "bench:planner": "node scripts/bench-planner.mjs",
+    "smoke:mcp": "node scripts/smoke-mcp.mjs",
+    "report:v3": "node scripts/report-v3.mjs",
+    "bench:v3": "node scripts/bench-v3.mjs",
+    "audit:events": "node scripts/audit-events-v4.mjs"
+  }
+}
