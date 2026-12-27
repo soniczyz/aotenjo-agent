@@ -1,0 +1,5 @@
+{
+  "decisionMode": "legacy",
+  "moneyReserve": 3,
+  "endAction": "stop"
+}
