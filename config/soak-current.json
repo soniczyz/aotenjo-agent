@@ -1,0 +1,9 @@
+{
+  "moneyReserve": 3,
+  "deleteTiles": false,
+  "buyTileModify": true,
+  "tileAddWeight": 8,
+  "maxTileChangesPerVisit": 1,
+  "gadgetUses": {"snakes_eye": 1},
+  "endAction": "stop"
+}

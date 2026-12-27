@@ -1,0 +1,8 @@
+{
+  "decisionMode": "win",
+  "rolloutTrials": 24,
+  "rolloutPlays": 6,
+  "rolloutMinGain": 0.06,
+  "moneyReserve": 3,
+  "endAction": "stop"
+}

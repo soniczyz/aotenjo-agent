@@ -1,0 +1,10 @@
+{
+  "decisionMode": "v3",
+  "rolloutTrials": 48,
+  "rolloutPlays": 6,
+  "rolloutMinGain": 0.03,
+  "moneyReserve": 3,
+  "allowNewRun": true,
+  "endAction": "menu",
+  "deleteTiles": true
+}

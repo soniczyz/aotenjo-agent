@@ -1,0 +1,23 @@
+{
+  "moneyReserve": 3,
+  "artifactCostWeight": 0.3,
+  "artifactWeights": {},
+  "pathWeights": {},
+  "bookWeights": {},
+  "gadgetWeights": {},
+  "gadgetUses": {},
+  "preferredYakus": {},
+  "scoreWeight": 1,
+  "distanceWeight": 0.18,
+  "ukeireWeight": 0.06,
+  "yakuWeight": 0.08,
+  "minPlayScore": 0,
+  "minUkeireToDiscard": 4,
+  "deleteTiles": true,
+  "buyTileModify": false,
+  "tileAddWeight": 0,
+  "maxTileChangesPerVisit": 1,
+  "allowNewRun": false,
+  "newRunChoice": "",
+  "endAction": "stop"
+}
