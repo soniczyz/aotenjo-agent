@@ -1,0 +1,14 @@
+{
+  "modID": "aotenjo_agent",
+  "name": "Aotenjo Agent Bridge",
+  "version": "1.0.3",
+  "artifactApiVersion": 2,
+  "supportedGameVersions": [
+    {
+      "minInclusive": "0.7.1.2",
+      "maxInclusive": "0.7.1.2"
+    }
+  ],
+  "author": "Aotenjo Agent",
+  "description": "Local bridge for Codex gameplay integration."
+}
